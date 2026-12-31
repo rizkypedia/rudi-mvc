@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This project has been archived and is no longer actively maintained.
+> The source code is preserved for historical and educational purposes.
+>
+> 
 # Rudi-MVC
 
 Rudi MVC ist a rudimentary MVC Framework for Web Applications. This Project is stil a work in Progress and experimentall, but the Core functionality such as Controller management
